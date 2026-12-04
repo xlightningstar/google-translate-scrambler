@@ -142,8 +142,8 @@ def parse_args():
         "-n",
         "--translations",
         type=int,
-        default=15,
-        help="Number of random translation steps to run. Default: 15.",
+        default=20,
+        help="Number of random translation steps to run. Default: %(default)s.",
     )
     parser.add_argument(
         "-o",
